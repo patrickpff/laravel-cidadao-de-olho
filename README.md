@@ -3,15 +3,15 @@
 Projeto desenvolvido como parte do processo seletivo da Codificar Sistemas Tecnológicos.
 O objetivo deste desafio é consumir dados de uma API externa, sincronizá-los localmente e disponibilizar uma interface para visualização das informações.
 
+> 🔗 Projeto original no GitLab:
+> https://gitlab.com/patrickpff/cidadao-de-olho
+
 # ⚙️ Tecnologias Utilizadas
 
-PHP 7.3.10
-
-Laravel Framework 6.x
-
-MySQL
-
-Outras dependências podem ser consultadas no arquivo composer.json
+- PHP 7.3.10
+- Laravel Framework 6.x
+- MySQL
+- Outras dependências podem ser consultadas no arquivo composer.json
 
 # 🚀 Como executar a aplicação
 ## 1️⃣ Criar o banco de dados
